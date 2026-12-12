@@ -43,8 +43,8 @@ section{margin-top:34px}
 .btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:15px 18px;margin-bottom:14px;box-shadow:var(--glow);font-weight:500;font-size:18px}
 .btn small{display:block;color:var(--muted);font-weight:400;font-size:14px}
 .btn:active{transform:scale(.99);box-shadow:0 0 10px rgba(122,82,28,.2)}
-.btn.main{background:#a3a8ad;color:#14110d}
-.btn.main small{color:var(--accent-ink);opacity:.85}
+.btn.main{background:linear-gradient(135deg,#6b3f14,#9a6429);color:#fff8ec;border-color:#4a2a0b;font-size:21px;font-weight:800;padding:18px 20px;box-shadow:0 6px 16px rgba(74,42,11,.35)}
+.btn.main small{color:#fff8ec;opacity:.95;font-weight:500;font-size:16px;text-decoration:underline;text-underline-offset:4px}
 #wa,#wa2{background:#0b0b0c;color:#f3ede3;border-color:#0b0b0c}#wa small,#wa2 small{color:#b9b4aa}
 ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
 ol.steps li{counter-increment:s;position:relative;padding:0 46px 16px 0}
@@ -93,12 +93,11 @@ footer{margin-top:36px;color:var(--muted);font-size:14px;text-align:center}
       <div class="fact"><b>٢٥٠ ريال</b><span>سعر الجلسة</span></div>
       <div class="fact"><b>٦٠ دقيقة</b><span>مدة الجلسة</span></div>
     </div>
-    <a class="btn main" id="book" href="#"><span>احجز جلستك من هنا<small>اختاري الموعد المناسب لك</small></span></a>
+    <a class="btn main" id="book" href="#"><span>احجزي جلستك<small>الرابط من هنا</small></span></a>
   
     <div style="margin-top:6px"><div class="box">
-      <div class="pay-row"><div><span>تحويل بنكي (آيبان)</span><b id="iban">SA3165000000148D35360001</b></div><button class="copy" data-copy="iban" type="button">نسخ</button></div>
-      <p class="note" style="margin:14px 0 10px;font-size:16px;color:var(--ink)">شاركي الإيصال على الواتساب</p>
-      <a class="btn" id="wa2" href="#" style="margin-bottom:0"><span>أرسلي الإيصال واتساب<small>لتثبيت موعدك بعد التحويل</small></span></a>
+      <div class="pay-row"><div><span>تحويل بنك محلي (آيبان)</span><b id="iban">SA3165000000148D35360001</b></div><button class="copy" data-copy="iban" type="button">نسخ</button></div>
+      <a class="btn" id="wa2" href="#" style="margin:14px 0 0"><span>شاركي الإيصال واتساب<small>لتثبيت موعدك بعد التحويل</small></span></a>
     </div></div>
   </section>
   <section>
