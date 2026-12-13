@@ -28,7 +28,7 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Tajawal","Segoe UI",Tahoma,sans-serif;line-height:1.85}
 main{max-width:480px;margin:0 auto;padding:28px 18px 48px}
-.hero{margin:0 0 14px;border-radius:20px;overflow:hidden;border:1.5px solid var(--line);box-shadow:var(--glow)}.hero img{display:block;width:100%;height:auto}
+.hero{width:290px;max-width:78%;margin:0 auto 14px;border-radius:20px;overflow:hidden;border:1.5px solid var(--line);box-shadow:var(--glow)}.hero img{display:block;width:100%;height:auto}
 h1{font-size:28px;color:#7a521c;font-weight:800;margin:0 0 8px;text-align:center}
 h2{font-size:21px;font-weight:800;margin:0 0 10px}
 .bio{color:#000;margin:0 0 6px;font-size:16px;text-align:center}
@@ -45,7 +45,35 @@ section{margin-top:34px}
 .btn:active{transform:scale(.99);box-shadow:0 0 10px rgba(122,82,28,.2)}
 .btn.main{background:linear-gradient(135deg,#6b3f14,#9a6429);color:#fff8ec;border-color:#4a2a0b;font-size:21px;font-weight:800;padding:18px 20px;box-shadow:0 6px 16px rgba(74,42,11,.35)}
 .btn.main small{color:#fff8ec;opacity:.95;font-weight:500;font-size:16px;text-decoration:underline;text-underline-offset:4px}
-#wa,#wa2{background:#0b0b0c;color:#f3ede3;border-color:#0b0b0c}#wa small,#wa2 small{color:#b9b4aa}
+#wa{background:#0b0b0c;color:#f3ede3;border-color:#0b0b0c}#wa small{color:#b9b4aa}
+.price{display:flex;gap:8px;margin:22px 0 0}
+.price div{flex:1;background:#d3d6da;border:1.5px solid #a9adb3;border-radius:10px;padding:5px 10px;text-align:center}
+.price b{display:block;font-size:21px;font-weight:800;color:#000;line-height:1.5}
+.price span{color:#222;font-size:13px}
+ol.flow{list-style:none;margin:0;padding:0}
+ol.flow li{position:relative;display:flex;align-items:center;gap:14px;padding:9px 0}
+ol.flow li::after{content:"";position:absolute;right:17px;top:0;bottom:0;width:2px;background:var(--line);z-index:0}
+ol.flow li:first-child::after{top:50%}
+ol.flow li:last-child::after{bottom:50%}
+ol.flow .n{position:relative;z-index:1;flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;font-size:18px}
+ol.flow .card{flex:1;min-width:0}
+.cta{display:flex;align-items:center;gap:14px;text-decoration:none;border-radius:16px;padding:14px 16px;border:1.5px solid transparent}
+.cta svg{flex:0 0 30px;width:30px;height:30px}
+.cta span{display:block;font-size:18px;font-weight:800;line-height:1.5}
+.cta small{display:block;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:4px;margin-top:2px}
+.cta:active{transform:scale(.99)}
+.cta.brown,.cta.dark{background:#faf6ee;color:#000;border-color:#cdbb9d;box-shadow:0 5px 14px rgba(74,42,11,.12)}
+.cta.brown svg,.cta.dark svg{color:#9a6429}
+.cta.brown small,.cta.dark small{color:#6b3f14}
+.paycard{background:#faf6ee;border:1.5px solid #cdbb9d;border-radius:16px;padding:14px 16px;box-shadow:0 5px 14px rgba(74,42,11,.12)}
+.ph{display:flex;align-items:center;gap:14px;padding-bottom:10px;border-bottom:1.5px solid #d9ccb4}
+.ph svg{width:30px;height:30px;color:#9a6429;flex:0 0 30px}
+.ph h3{margin:0;font-size:19px;font-weight:800;color:#000}
+.pl{font-size:14px;color:var(--muted);margin:10px 0 6px}
+.prow{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.prow b{min-width:0;background:#efe6d6;border:1.5px solid #d3c3a6;border-radius:10px;padding:9px 6px;font-size:clamp(12px,4vw,15.5px);direction:ltr;text-align:center;white-space:nowrap;color:#000}
+.prow .copy{width:100%;margin:0;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:transparent;color:#000;border:1.5px solid #bda985;border-radius:999px;padding:8px 12px;font-size:14px;font-weight:500}
+.prow .copy svg{width:16px;height:16px}
 ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
 ol.steps li{counter-increment:s;position:relative;padding:0 46px 16px 0}
 ol.steps li::before{content:counter(s);position:absolute;right:0;top:2px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800}
@@ -80,41 +108,35 @@ footer{margin-top:36px;color:var(--muted);font-size:14px;text-align:center}
   </section>
 
   <section>
-    <h2>كيف تتم الجلسة</h2>
-    <ol class="steps">
-      <li><b>احجزي الموعد</b><br>اختاري اليوم والوقت من رابط الحجز.</li>
-      <li><b>حوّلي المبلغ</b><br>بالتحويل البنكي، وأرسلي صورة الإيصال على الواتساب.</li>
-      <li><b>نلتقي في موعدنا</b><br>بعد الدفع يتثبّت موعدك.</li>
-    </ol>
-  </section>
-
-  <section style="margin-top:20px">
-    <div class="facts">
-      <div class="fact"><b>٢٥٠ ريال</b><span>سعر الجلسة</span></div>
-      <div class="fact"><b>٦٠ دقيقة</b><span>مدة الجلسة</span></div>
-    </div>
-    <a class="btn main" id="book" href="#"><span>احجزي جلستك<small>الرابط من هنا</small></span></a>
-  
-    <div style="margin-top:6px"><div class="box">
-      <div class="pay-row"><div><span>تحويل بنك محلي (آيبان)</span><b id="iban">SA3165000000148D35360001</b></div><button class="copy" data-copy="iban" type="button">نسخ</button></div>
-      <a class="btn" id="wa2" href="#" style="margin:14px 0 0"><span>شاركي الإيصال واتساب<small>لتثبيت موعدك بعد التحويل</small></span></a>
-    </div></div>
-  </section>
-  <section>
     <h2>ماذا تحصلين عليه في الجلسة؟</h2>
     <ul class="list">
       <li>وقت خاص بكِ تتحدثين فيه على راحتكِ، حتى لو لم تعرفي من أين تبدئين.</li>
       <li>أسئلة تساعدكِ على تسمية ما تشعرين به وفهم نفسكِ، وإضاءات للأماكن المظلمة التي نسيتها في داخلكِ.</li>
       <li>إعادة البسمة الجميلة على محيّاكِ.</li>
     </ul>
+    <div class="price"><div><b>٢٥٠ ريال</b><span>السعر</span></div><div><b>٦٠ دقيقة</b><span>المدة</span></div></div>
   </section>
-  
+
+  <section>
+    <h2>كيف تتم الجلسة؟</h2>
+        <ol class="flow">
+      <li><span class="n">1</span><div class="card"><a class="cta brown" id="book" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17M9 15l2 2 4-4"/></svg><span>احجزي جلستك<small>الرابط من هنا</small></span></a></div></li>
+      <li><span class="n">2</span><div class="card paycard">
+        <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg><h3>حوّلي المبلغ</h3></div>
+        <div class="pl">بنك محلي (آيبان)</div>
+        <div class="prow"><b id="iban">SA3165000000148D35360001</b><button class="copy" data-copy="iban" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V6a2 2 0 0 1 2-2h8"/></svg><span class="cl">نسخ</span></button></div>
+      </div></li>
+      <li><span class="n">3</span><div class="card"><a class="cta dark" id="wa2" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg><span>شاركيني الإيصال واتساب<small>الرابط من هنا</small></span></a></div></li>
+    </ol>
+  </section>
+
   <section class="box">
     <h2>بعد الجلسة: رأيك يهمني</h2>
     <p class="note" style="margin:0 0 12px">اكتبي كلمتين عن تجربتك وتوصلني على الواتساب.</p>
     <textarea id="msg" placeholder="كيف كانت تجربتك؟"></textarea>
     <a id="send" href="#" target="_blank" rel="noopener" style="display:block;margin-top:10px;width:100%;text-align:center;text-decoration:none;font-weight:800;font-size:17px;background:var(--ink);color:var(--bg);border-radius:12px;padding:13px">أرسلي تعليقك</a>
   </section>
+
   <section>
     <h2>سياسة التغيير والاسترجاع</h2>
     <div class="box">
@@ -123,6 +145,7 @@ footer{margin-top:36px;color:var(--muted);font-size:14px;text-align:center}
       <p class="note" style="margin:0;color:#c0281c;font-weight:500">نتمنى أن تكون هذه الشروط واضحة، حيث إنها ثابتة لجميع العملاء.</p>
     </div>
   </section>
+
   <section>
     <a class="btn" id="wa" href="#"><span>عندك سؤال آخر؟ تواصلي واتساب<small>أرد عليك في أقرب وقت</small></span></a>
   </section>
@@ -139,15 +162,16 @@ var wa = "https://wa.me/" + LINKS.whatsappNumber;
 document.getElementById("wa").href = wa;
 document.getElementById("wa2").href = wa + "?text=" + encodeURIComponent("السلام عليكم، هذا إيصال التحويل لحجز الجلسة");
 document.getElementById("book").href = LINKS.book || (wa + "?text=" + encodeURIComponent("السلام عليكم، ابغى احجز جلسة"));
-document.querySelectorAll("a.btn, #send").forEach(function(a){ a.target = "_blank"; a.rel = "noopener noreferrer"; });
+document.querySelectorAll("a.btn, a.cta, #send").forEach(function(a){ a.target = "_blank"; a.rel = "noopener noreferrer"; });
 var msg = document.getElementById("msg"), send = document.getElementById("send");
 function upd(){ send.href = wa + "?text=" + encodeURIComponent("تعليقي بعد الجلسة: " + msg.value.trim()); }
 msg.addEventListener("input", upd); upd();
 send.addEventListener("click", function(e){ if(!msg.value.trim()){ e.preventDefault(); msg.focus(); } });
 document.querySelectorAll(".copy").forEach(function(b){
   b.addEventListener("click", function(){
+    var l=b.querySelector(".cl")||b;
     var txt = document.getElementById(b.dataset.copy).textContent;
-    try{ navigator.clipboard.writeText(txt).then(function(){ b.textContent="تم النسخ"; setTimeout(function(){b.textContent="نسخ"},1500); }); }catch(e){ b.textContent="انسخي يدوياً"; }
+    try{ navigator.clipboard.writeText(txt).then(function(){ l.textContent="تم النسخ"; setTimeout(function(){l.textContent="نسخ"},1500); }); }catch(e){ l.textContent="انسخي يدوياً"; }
   });
 });
 </script>
